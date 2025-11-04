@@ -1,0 +1,480 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\Categorie\\CategorieList.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\components\\Categorie\\CategorieList.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\Categorie\\CategorieForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\components\\Categorie\\CategorieForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\auth\\LoginForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\components\\auth\\LoginForm.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\auth.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\services\\auth.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\categorie.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\services\\categorie.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\index.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\services\\index.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\index.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\types\\index.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\categorie.types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\types\\categorie.types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\auth.types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\types\\auth.types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\user.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\services\\user.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\.env.example||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\.env.example||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\config\\http-client.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\config\\http-client.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\pages\\auth\\LoginPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\pages\\auth\\LoginPage.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\App.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\App.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\contexts\\AuthContext.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\contexts\\AuthContext.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\auth\\LoginForm.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\components\\auth\\LoginForm.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\test\\test-http.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\test\\test-http.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\role.types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\types\\role.types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\user.types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\types\\user.types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\api.types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\types\\api.types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\tailwind.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\tailwind.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\env.d.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:user-management-frontend\\src\\env.d.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.tsx",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\auth\\LoginForm.tsx",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\components\\auth\\LoginForm.tsx",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\auth\\LoginForm.tsx",
+              "RelativeToolTip": "user-management-frontend\\src\\components\\auth\\LoginForm.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T08:22:07.657Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategorieForm.tsx",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\Categorie\\CategorieForm.tsx",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\components\\Categorie\\CategorieForm.tsx",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\Categorie\\CategorieForm.tsx",
+              "RelativeToolTip": "user-management-frontend\\src\\components\\Categorie\\CategorieForm.tsx",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-04T12:32:28.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategorieList.tsx",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\Categorie\\CategorieList.tsx",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\components\\Categorie\\CategorieList.tsx",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\Categorie\\CategorieList.tsx",
+              "RelativeToolTip": "user-management-frontend\\src\\components\\Categorie\\CategorieList.tsx",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-04T12:29:57.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "categorie.service.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\categorie.service.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\services\\categorie.service.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\categorie.service.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\services\\categorie.service.ts",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-04T12:21:19.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "index.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\index.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\types\\index.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\index.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\types\\index.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T07:50:54.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "auth.service.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\auth.service.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\services\\auth.service.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\auth.service.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\services\\auth.service.ts",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAwEQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T09:09:41.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "categorie.types.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\categorie.types.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\types\\categorie.types.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\categorie.types.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\types\\categorie.types.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-04T12:19:19.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "user.service.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\user.service.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\services\\user.service.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\user.service.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\services\\user.service.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T09:11:07.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "index.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\index.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\services\\index.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\services\\index.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\services\\index.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T09:12:13.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "vite.config.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\vite.config.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\vite.config.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\vite.config.ts",
+              "RelativeToolTip": "user-management-frontend\\vite.config.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-02T22:32:04.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\.env",
+              "RelativeDocumentMoniker": "user-management-frontend\\.env",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\.env",
+              "RelativeToolTip": "user-management-frontend\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-02T22:23:05.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": ".env.example",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\.env.example",
+              "RelativeDocumentMoniker": "user-management-frontend\\.env.example",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\.env.example",
+              "RelativeToolTip": "user-management-frontend\\.env.example",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-02T22:23:52.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "http-client.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\config\\http-client.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\config\\http-client.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\config\\http-client.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\config\\http-client.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T08:08:20.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "auth.types.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\auth.types.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\types\\auth.types.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\auth.types.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\types\\auth.types.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T07:44:21.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginPage.tsx",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\pages\\auth\\LoginPage.tsx",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\pages\\auth\\LoginPage.tsx",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\pages\\auth\\LoginPage.tsx",
+              "RelativeToolTip": "user-management-frontend\\src\\pages\\auth\\LoginPage.tsx",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAowJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T09:25:05.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.tsx",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\App.tsx",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\App.tsx",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\App.tsx",
+              "RelativeToolTip": "user-management-frontend\\src\\App.tsx",
+              "ViewState": "AgIAACgAAAAAAAAAAAAowDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T08:14:39.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthContext.tsx",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\contexts\\AuthContext.tsx",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\contexts\\AuthContext.tsx",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\contexts\\AuthContext.tsx",
+              "RelativeToolTip": "user-management-frontend\\src\\contexts\\AuthContext.tsx",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAowI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T09:23:49.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "main.tsx",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\main.tsx",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\main.tsx",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\main.tsx",
+              "RelativeToolTip": "user-management-frontend\\src\\main.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T09:27:00.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginForm.css",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\auth\\LoginForm.css",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\components\\auth\\LoginForm.css",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\components\\auth\\LoginForm.css",
+              "RelativeToolTip": "user-management-frontend\\src\\components\\auth\\LoginForm.css",
+              "ViewState": "AgIAACsAAAAAAAAAAAAUwEQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-03T08:23:35.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "test-http.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\test\\test-http.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\test\\test-http.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\test\\test-http.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\test\\test-http.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T08:14:01.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "role.types.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\role.types.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\types\\role.types.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\role.types.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\types\\role.types.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T07:48:00.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "user.types.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\user.types.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\types\\user.types.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\user.types.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\types\\user.types.ts",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T07:42:27.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "api.types.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\api.types.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\types\\api.types.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\types\\api.types.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\types\\api.types.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-03T07:41:06.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\index.css",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\index.css",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\index.css",
+              "RelativeToolTip": "user-management-frontend\\src\\index.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-02T22:50:45.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "tailwind.config.js",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\tailwind.config.js",
+              "RelativeDocumentMoniker": "user-management-frontend\\tailwind.config.js",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\tailwind.config.js",
+              "RelativeToolTip": "user-management-frontend\\tailwind.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-02T22:49:14.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "tsconfig.json",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\tsconfig.json",
+              "RelativeDocumentMoniker": "user-management-frontend\\tsconfig.json",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\tsconfig.json",
+              "RelativeToolTip": "user-management-frontend\\tsconfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-02T22:32:53.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "env.d.ts",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\env.d.ts",
+              "RelativeDocumentMoniker": "user-management-frontend\\src\\env.d.ts",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Documents\\S4\\full\\front_end\\user-management-frontend\\src\\env.d.ts",
+              "RelativeToolTip": "user-management-frontend\\src\\env.d.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-02T22:27:15.811Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
